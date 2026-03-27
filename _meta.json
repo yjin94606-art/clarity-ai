@@ -1,0 +1,24 @@
+{
+  "name": "clarity-ai",
+  "version": "2.0.0",
+  "displayName": "Clarity AI",
+  "tagline": "智能意图解析器 - 把啰嗦变成精准",
+  "description": "AI-Powered Intent Parser - Transform messy input into crystal-clear instructions. Features rule-based engine + optional Ollama AI. Privacy-first, fast, accurate.",
+  "keywords": [
+    "prompt",
+    "intent",
+    "parser",
+    "precision",
+    "clarity",
+    "natural-language",
+    "ai",
+    "chinese",
+    "english"
+  ],
+  "author": "Boss",
+  "homepage": "https://clawhub.ai/skills/clarity-ai",
+  "languages": ["Chinese", "English"],
+  "platforms": ["OpenClaw"],
+  "repository": "https://github.com/yjin94606/clarity-ai",
+  "tags": ["latest"]
+}
